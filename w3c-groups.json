@@ -51530,6 +51530,118 @@
   ]
  },
  {
+  "id": 181495,
+  "name": "Open Web Gaming and Creator Communities Community Group",
+  "is_closed": false,
+  "creation-date": "2026-11-30",
+  "description": "<p>The mission of the Open Web Gaming and Creator Communities Group is to advance open, accessible, secure, and interoperable web technologies for gaming communities, livestreamers, content creators, digital artists, and independent online platforms. Our vision is to build a more connected, inclusive, and open web ecosystem where independent communities and digital creators can collaborate and grow.</p>\n\n<p>The group will focus on:</p>\n\n<ul>\n<li>Open web technologies for gaming and creator communities.</li>\n<li>Game server discovery and cross-platform integration.</li>\n<li>Livestreaming technologies and web-based media integration.</li>\n<li>Content discovery, creator profiles, and digital identity interoperability.</li>\n<li>Digital music, online radio, and accessible multimedia experiences.</li>\n<li>Responsible integration of artificial intelligence.</li>\n<li>Web accessibility, privacy, security, and digital inclusion.</li>\n<li>Open-source tools and sustainable community platforms.</li>\n</ul>\n\n<p>The group aims to produce publicly available technical reports, best practices, implementation examples, and educational resources that support innovation and international collaboration. This group will not publish Specifications.</p>\n\n<p>Initiated by the PTX Community, the group welcomes developers, gamers, streamers, musicians, digital creators, researchers, and technology enthusiasts from around the world. Participation is open to everyone, regardless of geographic location or organizational affiliation.</p>",
+  "shortname": "webgamingcreators",
+  "spec-publisher": true,
+  "discr": "w3cgroup",
+  "_links": {
+   "homepage": {
+    "href": "https://www.w3.org/community/webgamingcreators/"
+   },
+   "users": {
+    "href": "https://api.w3.org/groups/cg/webgamingcreators/users"
+   },
+   "services": {
+    "href": "https://api.w3.org/groups/cg/webgamingcreators/services"
+   },
+   "chairs": {
+    "href": "https://api.w3.org/groups/cg/webgamingcreators/chairs"
+   },
+   "join": {
+    "href": "https://www.w3.org/community/webgamingcreators/join"
+   },
+   "participations": {
+    "href": "https://api.w3.org/groups/cg/webgamingcreators/participations"
+   },
+   "self": {
+    "href": "https://api.w3.org/groups/cg/webgamingcreators"
+   }
+  },
+  "type": "community group",
+  "@context": "https://w3c.github.io/groups/contexts/group.jsonld",
+  "tr-publisher": false,
+  "group-type": "cg",
+  "identifier": "cg/webgamingcreators",
+  "services": [
+   {
+    "href": "https://api.w3.org/services/46365",
+    "title": "internal-webgamingcreators (Mailing List)",
+    "details": {
+     "closed": false,
+     "type": "lists",
+     "link": "https://lists.w3.org/Archives/Member/internal-webgamingcreators/",
+     "shortdesc": "internal-webgamingcreators",
+     "_links": {
+      "self": {
+       "href": "https://api.w3.org/services/46365"
+      },
+      "groups": {
+       "href": "https://api.w3.org/services/46365/groups"
+      }
+     }
+    }
+   },
+   {
+    "href": "https://api.w3.org/services/46363",
+    "title": "IRC (Chat)",
+    "details": {
+     "closed": false,
+     "type": "chat",
+     "link": "irc://irc.w3.org/#webgamingcreators",
+     "shortdesc": "IRC",
+     "_links": {
+      "self": {
+       "href": "https://api.w3.org/services/46363"
+      },
+      "groups": {
+       "href": "https://api.w3.org/services/46363/groups"
+      }
+     }
+    }
+   },
+   {
+    "href": "https://api.w3.org/services/46364",
+    "title": "public-webgamingcreators (Mailing List)",
+    "details": {
+     "closed": false,
+     "type": "lists",
+     "link": "https://lists.w3.org/Archives/Public/public-webgamingcreators/",
+     "shortdesc": "public-webgamingcreators",
+     "_links": {
+      "self": {
+       "href": "https://api.w3.org/services/46364"
+      },
+      "groups": {
+       "href": "https://api.w3.org/services/46364/groups"
+      }
+     }
+    }
+   },
+   {
+    "href": "https://api.w3.org/services/46362",
+    "title": "RSS (RSS)",
+    "details": {
+     "closed": false,
+     "type": "rss",
+     "link": "https://www.w3.org/community/webgamingcreators/feed/",
+     "shortdesc": "RSS",
+     "_links": {
+      "self": {
+       "href": "https://api.w3.org/services/46362"
+      },
+      "groups": {
+       "href": "https://api.w3.org/services/46362/groups"
+      }
+     }
+    }
+   }
+  ]
+ },
+ {
   "id": 67216,
   "name": "Open and Interactive Widgets for STEM Community Group",
   "is_closed": true,
