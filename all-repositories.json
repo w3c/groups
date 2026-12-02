@@ -28483,6 +28483,17 @@
  },
  {
   "@context": "https://w3c.github.io/groups/contexts/repository.jsonld",
+  "name": "jk-test-pvr",
+  "owner": {
+   "login": "w3c"
+  },
+  "url": "https://github.com/w3c/jk-test-pvr",
+  "description": "test for pvr settings / deployment",
+  "isArchived": false,
+  "isPrivate": false
+ },
+ {
+  "@context": "https://w3c.github.io/groups/contexts/repository.jsonld",
   "name": "jlreq",
   "owner": {
    "login": "w3c"
