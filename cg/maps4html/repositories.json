@@ -85,6 +85,23 @@
  },
  {
   "@context": "https://w3c.github.io/groups/contexts/repository.jsonld",
+  "name": "MapML-Skins",
+  "owner": {
+   "login": "Maps4HTML"
+  },
+  "url": "https://github.com/Maps4HTML/MapML-Skins",
+  "description": "Prototype custom control sets (skins) for <mapml-viewer>",
+  "isArchived": false,
+  "isPrivate": false,
+  "w3cjson": {
+   "group": [
+    "cg/maps4html"
+   ],
+   "exposed": true
+  }
+ },
+ {
+  "@context": "https://w3c.github.io/groups/contexts/repository.jsonld",
   "name": "MapML-Specification",
   "owner": {
    "login": "Maps4HTML"
