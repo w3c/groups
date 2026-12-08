@@ -42726,6 +42726,23 @@
  },
  {
   "@context": "https://w3c.github.io/groups/contexts/repository.jsonld",
+  "name": "built-in-ai-evals",
+  "owner": {
+   "login": "webmachinelearning"
+  },
+  "url": "https://github.com/webmachinelearning/built-in-ai-evals",
+  "description": "Built-in AI Evals",
+  "isArchived": false,
+  "isPrivate": false,
+  "w3cjson": {
+   "group": [
+    "cg/webmachinelearning"
+   ],
+   "exposed": true
+  }
+ },
+ {
+  "@context": "https://w3c.github.io/groups/contexts/repository.jsonld",
   "name": "charter",
   "owner": {
    "login": "webmachinelearning"
