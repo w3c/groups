@@ -20400,6 +20400,30 @@
  },
  {
   "@context": "https://w3c.github.io/groups/contexts/repository.jsonld",
+  "name": "multicast-cg",
+  "owner": {
+   "login": "w3c-cg"
+  },
+  "url": "https://github.com/w3c-cg/multicast-cg",
+  "homepageUrl": "https://w3c-cg.github.io/multicast-cg/",
+  "description": "Docs for initial W3C Multicast Community Group proposal",
+  "isArchived": false,
+  "isPrivate": false,
+  "w3cjson": {
+   "group": [
+    "cg/multicast"
+   ],
+   "contacts": [
+    "dontcallmedom"
+   ],
+   "repo-type": [
+    "cg-report"
+   ],
+   "exposed": true
+  }
+ },
+ {
+  "@context": "https://w3c.github.io/groups/contexts/repository.jsonld",
   "name": "music-notationref",
   "owner": {
    "login": "w3c-cg"
@@ -24634,13 +24658,13 @@
   "isPrivate": false,
   "w3cjson": {
    "group": [
-    80485
+    "wg/webperf"
    ],
    "contacts": [
     "yoavweiss"
    ],
    "repo-type": [
-    "cg-report"
+    "rec-track"
    ],
    "exposed": true
   }
