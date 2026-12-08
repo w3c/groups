@@ -46259,11 +46259,10 @@
  {
   "id": 131839,
   "name": "Multicast Community Group",
-  "is_closed": true,
+  "is_closed": false,
   "creation-date": "2021-06-11",
-  "description": "The mission of the Multicast web community group is to enable multicast IP transport for web traffic to efficiently solve scalability problems in networking and web operations.  Please see the <a rel=\"nofollow\" href=\"https://w3c.github.io/multicast-cg/multicast-cg-charter.html\">charter</a> for details.",
+  "description": "The Multicast Community Group provides an open forum for interoperable standards and implementation work on multicast delivery to web clients and applications. The group focuses on receive-only source-specific multicast; browser APIs and their permission, consent, security and privacy models; how user agents enforce authentication and congestion control; and native multicast, Automatic Multicast Tunneling (AMT) and other network interworking. Beyond that, it looks at how user agents could support the multicast extensions to QUIC proposed at the IETF, and what that would need from the WebTransport API, in coordination with the WebTransport Working Group; and at how user agents could receive Media over QUIC delivered over multicast. It also covers use cases and requirements for delivering HTTP objects to unmodified clients through multicast-to-HTTP gateways, as in DVB-MABR, and for how Fetch and HTML downloads could use multicast. The group will document use cases, identify requirements, develop proposals and implementation or testing guidance, and coordinate with relevant W3C and IETF groups and the WHATWG. It will not define network protocols for multicast transport or routing, which stay with the IETF.",
   "shortname": "multicast",
-  "closed_date": "2023-12-11",
   "spec-publisher": true,
   "discr": "w3cgroup",
   "_links": {
@@ -46295,6 +46294,24 @@
   "group-type": "cg",
   "identifier": "cg/multicast",
   "services": [
+   {
+    "href": "https://api.w3.org/services/46369",
+    "title": "GitHub (Version Control)",
+    "details": {
+     "closed": false,
+     "type": "repository",
+     "link": "https://github.com/w3c/multicast-cg",
+     "shortdesc": "GitHub",
+     "_links": {
+      "self": {
+       "href": "https://api.w3.org/services/46369"
+      },
+      "groups": {
+       "href": "https://api.w3.org/services/46369/groups"
+      }
+     }
+    }
+   },
    {
     "href": "https://api.w3.org/services/33218",
     "title": "internal-multicast (Mailing List)",
