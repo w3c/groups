@@ -677,6 +677,30 @@
  },
  {
   "@context": "https://w3c.github.io/groups/contexts/repository.jsonld",
+  "name": "layout_pages_tests",
+  "owner": {
+   "login": "w3c"
+  },
+  "url": "https://github.com/w3c/layout_pages_tests",
+  "description": "Document interactive tests here for language enablement, gap analyis, exploration, etc.",
+  "isArchived": false,
+  "isPrivate": false,
+  "w3cjson": {
+   "group": [
+    "wg/i18n-core"
+   ],
+   "contacts": [
+    "xfq",
+    "rishida"
+   ],
+   "repo-type": [
+    "tests"
+   ],
+   "exposed": true
+  }
+ },
+ {
+  "@context": "https://w3c.github.io/groups/contexts/repository.jsonld",
   "name": "line_paragraph_tests",
   "owner": {
    "login": "w3c"
@@ -889,10 +913,11 @@
     "wg/i18n-core"
    ],
    "contacts": [
+    "xfq",
     "rishida"
    ],
    "repo-type": [
-    "homepage"
+    "tests"
    ],
    "exposed": true
   }
