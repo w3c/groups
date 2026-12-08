@@ -6071,6 +6071,118 @@
   ]
  },
  {
+  "id": 181695,
+  "name": "Agentic Web Community Group",
+  "is_closed": false,
+  "creation-date": "2026-12-08",
+  "description": "<p>The Agentic Web Community Group provides a complementary incubation forum for the standardization activities anticipated in the (anticipated) Agentic Web Working Group. It develops and evaluates proposals for Web platform capabilities within or closely related to the Working Group's anticipated scope, informing potential future standardization and charter development.</p>",
+  "shortname": "awcg",
+  "spec-publisher": true,
+  "discr": "w3cgroup",
+  "_links": {
+   "homepage": {
+    "href": "https://www.w3.org/community/awcg/"
+   },
+   "users": {
+    "href": "https://api.w3.org/groups/cg/awcg/users"
+   },
+   "services": {
+    "href": "https://api.w3.org/groups/cg/awcg/services"
+   },
+   "chairs": {
+    "href": "https://api.w3.org/groups/cg/awcg/chairs"
+   },
+   "join": {
+    "href": "https://www.w3.org/community/awcg/join"
+   },
+   "participations": {
+    "href": "https://api.w3.org/groups/cg/awcg/participations"
+   },
+   "self": {
+    "href": "https://api.w3.org/groups/cg/awcg"
+   }
+  },
+  "type": "community group",
+  "@context": "https://w3c.github.io/groups/contexts/group.jsonld",
+  "tr-publisher": false,
+  "group-type": "cg",
+  "identifier": "cg/awcg",
+  "services": [
+   {
+    "href": "https://api.w3.org/services/46373",
+    "title": "internal-awcg (Mailing List)",
+    "details": {
+     "closed": false,
+     "type": "lists",
+     "link": "https://lists.w3.org/Archives/Member/internal-awcg/",
+     "shortdesc": "internal-awcg",
+     "_links": {
+      "self": {
+       "href": "https://api.w3.org/services/46373"
+      },
+      "groups": {
+       "href": "https://api.w3.org/services/46373/groups"
+      }
+     }
+    }
+   },
+   {
+    "href": "https://api.w3.org/services/46371",
+    "title": "IRC (Chat)",
+    "details": {
+     "closed": false,
+     "type": "chat",
+     "link": "irc://irc.w3.org/#awcg",
+     "shortdesc": "IRC",
+     "_links": {
+      "self": {
+       "href": "https://api.w3.org/services/46371"
+      },
+      "groups": {
+       "href": "https://api.w3.org/services/46371/groups"
+      }
+     }
+    }
+   },
+   {
+    "href": "https://api.w3.org/services/46372",
+    "title": "public-awcg (Mailing List)",
+    "details": {
+     "closed": false,
+     "type": "lists",
+     "link": "https://lists.w3.org/Archives/Public/public-awcg/",
+     "shortdesc": "public-awcg",
+     "_links": {
+      "self": {
+       "href": "https://api.w3.org/services/46372"
+      },
+      "groups": {
+       "href": "https://api.w3.org/services/46372/groups"
+      }
+     }
+    }
+   },
+   {
+    "href": "https://api.w3.org/services/46370",
+    "title": "RSS (RSS)",
+    "details": {
+     "closed": false,
+     "type": "rss",
+     "link": "https://www.w3.org/community/awcg/feed/",
+     "shortdesc": "RSS",
+     "_links": {
+      "self": {
+       "href": "https://api.w3.org/services/46370"
+      },
+      "groups": {
+       "href": "https://api.w3.org/services/46370/groups"
+      }
+     }
+    }
+   }
+  ]
+ },
+ {
   "id": 74226,
   "name": "Agriculture Community Group",
   "is_closed": true,
