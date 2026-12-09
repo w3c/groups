@@ -37,6 +37,24 @@
  "identifier": "cg/awcg",
  "services": [
   {
+   "href": "https://api.w3.org/services/46374",
+   "title": "GitHub (Version Control)",
+   "details": {
+    "closed": false,
+    "type": "repository",
+    "link": "https://github.com/w3c-cg/agentic-web",
+    "shortdesc": "GitHub",
+    "_links": {
+     "self": {
+      "href": "https://api.w3.org/services/46374"
+     },
+     "groups": {
+      "href": "https://api.w3.org/services/46374/groups"
+     }
+    }
+   }
+  },
+  {
    "href": "https://api.w3.org/services/46373",
    "title": "internal-awcg (Mailing List)",
    "details": {
