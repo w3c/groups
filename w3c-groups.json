@@ -82491,6 +82491,118 @@
   ]
  },
  {
+  "id": 181743,
+  "name": "Web Ecosystem Japan Community Group",
+  "is_closed": false,
+  "creation-date": "2026-12-10",
+  "description": "<p>The mission of the Web Ecosystem Japan Community Group is to help the web community in Japan engage more closely with W3C, standards work, and browser vendors, and to sustain an effective, two-way feedback cycle among them.</p>\n\n<p>The group is based in Japan and operates in both Japanese and English. Participation is open to anyone, regardless of nationality or location.</p>\n\n<h4>Scope</h4>\n<ul>\n  <li>Gathering feedback, questions, and use cases from web developers in Japan about web standards and browser features</li>\n  <li>Relaying that feedback to relevant W3C groups, other standards bodies, and browser vendors</li>\n  <li>Sharing updates on standards and browser implementations with the community in Japan, including in Japanese</li>\n  <li>Hosting discussions and events that bring developers, standards participants, and vendors together</li>\n</ul>\n\n<h4>Deliverables</h4>\n<ul>\n  <li>Event reports and meeting notes</li>\n  <li>Summaries of feedback and use cases gathered from the community</li>\n</ul>\n\n<p>This group will not publish Specifications.</p>",
+  "shortname": "web-ecosystem-jp",
+  "spec-publisher": false,
+  "discr": "w3cgroup",
+  "_links": {
+   "homepage": {
+    "href": "https://www.w3.org/community/web-ecosystem-jp/"
+   },
+   "users": {
+    "href": "https://api.w3.org/groups/cg/web-ecosystem-jp/users"
+   },
+   "services": {
+    "href": "https://api.w3.org/groups/cg/web-ecosystem-jp/services"
+   },
+   "chairs": {
+    "href": "https://api.w3.org/groups/cg/web-ecosystem-jp/chairs"
+   },
+   "join": {
+    "href": "https://www.w3.org/community/web-ecosystem-jp/join"
+   },
+   "participations": {
+    "href": "https://api.w3.org/groups/cg/web-ecosystem-jp/participations"
+   },
+   "self": {
+    "href": "https://api.w3.org/groups/cg/web-ecosystem-jp"
+   }
+  },
+  "type": "community group",
+  "@context": "https://w3c.github.io/groups/contexts/group.jsonld",
+  "tr-publisher": false,
+  "group-type": "cg",
+  "identifier": "cg/web-ecosystem-jp",
+  "services": [
+   {
+    "href": "https://api.w3.org/services/46378",
+    "title": "internal-web-ecosystem-jp (Mailing List)",
+    "details": {
+     "closed": false,
+     "type": "lists",
+     "link": "https://lists.w3.org/Archives/Member/internal-web-ecosystem-jp/",
+     "shortdesc": "internal-web-ecosystem-jp",
+     "_links": {
+      "self": {
+       "href": "https://api.w3.org/services/46378"
+      },
+      "groups": {
+       "href": "https://api.w3.org/services/46378/groups"
+      }
+     }
+    }
+   },
+   {
+    "href": "https://api.w3.org/services/46376",
+    "title": "IRC (Chat)",
+    "details": {
+     "closed": false,
+     "type": "chat",
+     "link": "irc://irc.w3.org/#web-ecosystem-jp",
+     "shortdesc": "IRC",
+     "_links": {
+      "self": {
+       "href": "https://api.w3.org/services/46376"
+      },
+      "groups": {
+       "href": "https://api.w3.org/services/46376/groups"
+      }
+     }
+    }
+   },
+   {
+    "href": "https://api.w3.org/services/46377",
+    "title": "public-web-ecosystem-jp (Mailing List)",
+    "details": {
+     "closed": false,
+     "type": "lists",
+     "link": "https://lists.w3.org/Archives/Public/public-web-ecosystem-jp/",
+     "shortdesc": "public-web-ecosystem-jp",
+     "_links": {
+      "self": {
+       "href": "https://api.w3.org/services/46377"
+      },
+      "groups": {
+       "href": "https://api.w3.org/services/46377/groups"
+      }
+     }
+    }
+   },
+   {
+    "href": "https://api.w3.org/services/46375",
+    "title": "RSS (RSS)",
+    "details": {
+     "closed": false,
+     "type": "rss",
+     "link": "https://www.w3.org/community/web-ecosystem-jp/feed/",
+     "shortdesc": "RSS",
+     "_links": {
+      "self": {
+       "href": "https://api.w3.org/services/46375"
+      },
+      "groups": {
+       "href": "https://api.w3.org/services/46375/groups"
+      }
+     }
+    }
+   }
+  ]
+ },
+ {
   "id": 177733,
   "name": "Web Editing Community Group",
   "is_closed": false,
