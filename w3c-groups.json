@@ -89818,6 +89818,33 @@
   ]
  },
  {
+  "id": 181739,
+  "name": "WebDX CG Chairs",
+  "is_closed": false,
+  "creation-date": "2026-12-10",
+  "shortname": "webdx-chairs",
+  "discr": "tf",
+  "_links": {
+   "users": {
+    "href": "https://api.w3.org/groups/tf/webdx-chairs/users"
+   },
+   "services": {
+    "href": "https://api.w3.org/groups/tf/webdx-chairs/services"
+   },
+   "chairs": {
+    "href": "https://api.w3.org/groups/tf/webdx-chairs/chairs"
+   },
+   "self": {
+    "href": "https://api.w3.org/groups/tf/webdx-chairs"
+   }
+  },
+  "@context": "https://w3c.github.io/groups/contexts/group.jsonld",
+  "tr-publisher": false,
+  "identifier": "tf/webdx-chairs",
+  "group-type": "tf",
+  "services": []
+ },
+ {
   "id": 140537,
   "name": "WebDX Community Group",
   "is_closed": false,
