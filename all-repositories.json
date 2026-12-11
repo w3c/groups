@@ -22314,23 +22314,6 @@
  },
  {
   "@context": "https://w3c.github.io/groups/contexts/repository.jsonld",
-  "name": "EasierRDF",
-  "owner": {
-   "login": "w3c"
-  },
-  "url": "https://github.com/w3c/EasierRDF",
-  "description": "Making RDF easy enough for most developers",
-  "isArchived": false,
-  "isPrivate": false,
-  "w3cjson": {
-   "group": [
-    "cg/rdf-dev"
-   ],
-   "exposed": true
-  }
- },
- {
-  "@context": "https://w3c.github.io/groups/contexts/repository.jsonld",
   "name": "Eunomia",
   "owner": {
    "login": "w3c"
@@ -22383,23 +22366,6 @@
     "tool"
    ],
    "policy": "restricted",
-   "exposed": true
-  }
- },
- {
-  "@context": "https://w3c.github.io/groups/contexts/repository.jsonld",
-  "name": "HTMLSourcingInbandTracks",
-  "owner": {
-   "login": "w3c"
-  },
-  "url": "https://github.com/w3c/HTMLSourcingInbandTracks",
-  "description": "Specification for sourcing inband tracks into HTML",
-  "isArchived": false,
-  "isPrivate": false,
-  "w3cjson": {
-   "group": [
-    "cg/inbandtracks"
-   ],
    "exposed": true
   }
  },
@@ -38604,24 +38570,6 @@
   "description": "Mirror of tests for Web EcmaScript http://wiki.whatwg.org/wiki/Web_ECMAScript",
   "isArchived": true,
   "isPrivate": false
- },
- {
-  "@context": "https://w3c.github.io/groups/contexts/repository.jsonld",
-  "name": "web-ledger",
-  "owner": {
-   "login": "w3c"
-  },
-  "url": "https://github.com/w3c/web-ledger",
-  "homepageUrl": "https://w3c.github.io/web-ledger/",
-  "description": "A format and protocol for decentralized Ledgers on the Web",
-  "isArchived": false,
-  "isPrivate": false,
-  "w3cjson": {
-   "group": [
-    "cg/blockchain"
-   ],
-   "exposed": true
-  }
  },
  {
   "@context": "https://w3c.github.io/groups/contexts/repository.jsonld",
