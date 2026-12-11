@@ -2528,6 +2528,118 @@
   ]
  },
  {
+  "id": 181783,
+  "name": "Accessibility Japan Community Group",
+  "is_closed": false,
+  "creation-date": "2026-12-11",
+  "description": "<p>The Accessibility Japan Community Group aims to encourage and support accessibility initiatives in Japan and broaden participation in these efforts. The group will discuss accessibility issues related to the Japanese language and the use of the web in Japan, share information about W3C standards in Japanese, and provide feedback to relevant W3C groups.</p>\n\n<p>The group is open to anyone interested in web accessibility, including people with disabilities, developers, designers, researchers, and students. Activities may include meetups, conferences, workshops, and joint research. The group will also help students from different universities and colleges connect with one another and take part in W3C activities. This group will not publish Specifications.</p>",
+  "shortname": "a11yjp",
+  "spec-publisher": true,
+  "discr": "w3cgroup",
+  "_links": {
+   "homepage": {
+    "href": "https://www.w3.org/community/a11yjp/"
+   },
+   "users": {
+    "href": "https://api.w3.org/groups/cg/a11yjp/users"
+   },
+   "services": {
+    "href": "https://api.w3.org/groups/cg/a11yjp/services"
+   },
+   "chairs": {
+    "href": "https://api.w3.org/groups/cg/a11yjp/chairs"
+   },
+   "join": {
+    "href": "https://www.w3.org/community/a11yjp/join"
+   },
+   "participations": {
+    "href": "https://api.w3.org/groups/cg/a11yjp/participations"
+   },
+   "self": {
+    "href": "https://api.w3.org/groups/cg/a11yjp"
+   }
+  },
+  "type": "community group",
+  "@context": "https://w3c.github.io/groups/contexts/group.jsonld",
+  "tr-publisher": false,
+  "group-type": "cg",
+  "identifier": "cg/a11yjp",
+  "services": [
+   {
+    "href": "https://api.w3.org/services/46382",
+    "title": "internal-a11yjp (Mailing List)",
+    "details": {
+     "closed": false,
+     "type": "lists",
+     "link": "https://lists.w3.org/Archives/Member/internal-a11yjp/",
+     "shortdesc": "internal-a11yjp",
+     "_links": {
+      "self": {
+       "href": "https://api.w3.org/services/46382"
+      },
+      "groups": {
+       "href": "https://api.w3.org/services/46382/groups"
+      }
+     }
+    }
+   },
+   {
+    "href": "https://api.w3.org/services/46380",
+    "title": "IRC (Chat)",
+    "details": {
+     "closed": false,
+     "type": "chat",
+     "link": "irc://irc.w3.org/#a11yjp",
+     "shortdesc": "IRC",
+     "_links": {
+      "self": {
+       "href": "https://api.w3.org/services/46380"
+      },
+      "groups": {
+       "href": "https://api.w3.org/services/46380/groups"
+      }
+     }
+    }
+   },
+   {
+    "href": "https://api.w3.org/services/46381",
+    "title": "public-a11yjp (Mailing List)",
+    "details": {
+     "closed": false,
+     "type": "lists",
+     "link": "https://lists.w3.org/Archives/Public/public-a11yjp/",
+     "shortdesc": "public-a11yjp",
+     "_links": {
+      "self": {
+       "href": "https://api.w3.org/services/46381"
+      },
+      "groups": {
+       "href": "https://api.w3.org/services/46381/groups"
+      }
+     }
+    }
+   },
+   {
+    "href": "https://api.w3.org/services/46379",
+    "title": "RSS (RSS)",
+    "details": {
+     "closed": false,
+     "type": "rss",
+     "link": "https://www.w3.org/community/a11yjp/feed/",
+     "shortdesc": "RSS",
+     "_links": {
+      "self": {
+       "href": "https://api.w3.org/services/46379"
+      },
+      "groups": {
+       "href": "https://api.w3.org/services/46379/groups"
+      }
+     }
+    }
+   }
+  ]
+ },
+ {
   "id": 161589,
   "name": "Accessibility Roles and Responsibilities Mapping (ARRM) Community Group",
   "is_closed": false,
