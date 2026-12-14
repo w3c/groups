@@ -53768,6 +53768,118 @@
   ]
  },
  {
+  "id": 181820,
+  "name": "Persistent Human–AI Teams on the Web Community Group",
+  "is_closed": false,
+  "creation-date": "2026-12-14",
+  "description": "<p>As people connect more agents, tools and devices, a human–AI team can act across more Web services. What can this expanded team do, who may act for it, and which earlier results still apply? We use “composite human–AI entity” for the people and systems working towards a shared goal across sessions, with distinct roles and a changing set of capabilities.</p>\n\n<p>The mission of this group is to make those changes understandable across Web services. Our first test asks whether a publishing service can infer human review of a specific text from a meeting record of approval alone. We will compare existing vocabularies and develop interoperable mappings and tests for contributions, authority and outcomes as teams change. We welcome Web developers, accessibility and privacy specialists, and researchers in human–AI teaming. This group may publish Specifications.</p>",
+  "shortname": "hai-teams",
+  "spec-publisher": true,
+  "discr": "w3cgroup",
+  "_links": {
+   "homepage": {
+    "href": "https://www.w3.org/community/hai-teams/"
+   },
+   "users": {
+    "href": "https://api.w3.org/groups/cg/hai-teams/users"
+   },
+   "services": {
+    "href": "https://api.w3.org/groups/cg/hai-teams/services"
+   },
+   "chairs": {
+    "href": "https://api.w3.org/groups/cg/hai-teams/chairs"
+   },
+   "join": {
+    "href": "https://www.w3.org/community/hai-teams/join"
+   },
+   "participations": {
+    "href": "https://api.w3.org/groups/cg/hai-teams/participations"
+   },
+   "self": {
+    "href": "https://api.w3.org/groups/cg/hai-teams"
+   }
+  },
+  "type": "community group",
+  "@context": "https://w3c.github.io/groups/contexts/group.jsonld",
+  "tr-publisher": false,
+  "group-type": "cg",
+  "identifier": "cg/hai-teams",
+  "services": [
+   {
+    "href": "https://api.w3.org/services/46386",
+    "title": "internal-hai-teams (Mailing List)",
+    "details": {
+     "closed": false,
+     "type": "lists",
+     "link": "https://lists.w3.org/Archives/Member/internal-hai-teams/",
+     "shortdesc": "internal-hai-teams",
+     "_links": {
+      "self": {
+       "href": "https://api.w3.org/services/46386"
+      },
+      "groups": {
+       "href": "https://api.w3.org/services/46386/groups"
+      }
+     }
+    }
+   },
+   {
+    "href": "https://api.w3.org/services/46384",
+    "title": "IRC (Chat)",
+    "details": {
+     "closed": false,
+     "type": "chat",
+     "link": "irc://irc.w3.org/#hai-teams",
+     "shortdesc": "IRC",
+     "_links": {
+      "self": {
+       "href": "https://api.w3.org/services/46384"
+      },
+      "groups": {
+       "href": "https://api.w3.org/services/46384/groups"
+      }
+     }
+    }
+   },
+   {
+    "href": "https://api.w3.org/services/46385",
+    "title": "public-hai-teams (Mailing List)",
+    "details": {
+     "closed": false,
+     "type": "lists",
+     "link": "https://lists.w3.org/Archives/Public/public-hai-teams/",
+     "shortdesc": "public-hai-teams",
+     "_links": {
+      "self": {
+       "href": "https://api.w3.org/services/46385"
+      },
+      "groups": {
+       "href": "https://api.w3.org/services/46385/groups"
+      }
+     }
+    }
+   },
+   {
+    "href": "https://api.w3.org/services/46383",
+    "title": "RSS (RSS)",
+    "details": {
+     "closed": false,
+     "type": "rss",
+     "link": "https://www.w3.org/community/hai-teams/feed/",
+     "shortdesc": "RSS",
+     "_links": {
+      "self": {
+       "href": "https://api.w3.org/services/46383"
+      },
+      "groups": {
+       "href": "https://api.w3.org/services/46383/groups"
+      }
+     }
+    }
+   }
+  ]
+ },
+ {
   "id": 54519,
   "name": "Philosophy of the Web Community Group",
   "is_closed": true,
@@ -58283,7 +58395,7 @@
   },
   "type": "working group",
   "start-date": "2022-07-21",
-  "end-date": "2026-12-18",
+  "end-date": "2027-06-18",
   "@context": "https://w3c.github.io/groups/contexts/group.jsonld",
   "tr-publisher": true,
   "group-type": "wg",
