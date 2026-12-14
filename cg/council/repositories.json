@@ -21,5 +21,29 @@
    ],
    "exposed": true
   }
+ },
+ {
+  "@context": "https://w3c.github.io/groups/contexts/repository.jsonld",
+  "name": "w3c-website-incubation",
+  "owner": {
+   "login": "w3c"
+  },
+  "url": "https://github.com/w3c/w3c-website-incubation",
+  "homepageUrl": "https://incubation.w3.org",
+  "description": "incubation.w3.org website",
+  "isArchived": false,
+  "isPrivate": false,
+  "w3cjson": {
+   "repo-type": [
+    "process"
+   ],
+   "contacts": [
+    "ianbjacobs"
+   ],
+   "group": [
+    "cg/council"
+   ],
+   "exposed": true
+  }
  }
 ]
