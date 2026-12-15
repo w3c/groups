@@ -27896,6 +27896,28 @@
  },
  {
   "@context": "https://w3c.github.io/groups/contexts/repository.jsonld",
+  "name": "native-app-payment-handler",
+  "owner": {
+   "login": "w3c"
+  },
+  "url": "https://github.com/w3c/native-app-payment-handler",
+  "isArchived": false,
+  "isPrivate": false,
+  "w3cjson": {
+   "group": [
+    "wg/payments"
+   ],
+   "contacts": [
+    "ij@w3.org"
+   ],
+   "repo-type": [
+    "rec-track"
+   ],
+   "exposed": true
+  }
+ },
+ {
+  "@context": "https://w3c.github.io/groups/contexts/repository.jsonld",
   "name": "naur",
   "owner": {
    "login": "w3c"
@@ -31712,7 +31734,7 @@
    "login": "w3c"
   },
   "url": "https://github.com/w3c/type-samples",
-  "homepageUrl": "https://w3c.github.io/type-samples/",
+  "homepageUrl": "https://www.w3.org/International/type-samples/",
   "description": "A place to find and contribute examples of typographic features in text, especially from non-Latin scripts.  Please read the instructions below before contributing images or comments. Use this link to find items 👇",
   "isArchived": false,
   "isPrivate": false,
@@ -35721,6 +35743,7 @@
    "login": "w3ctag"
   },
   "url": "https://github.com/w3ctag/guac-finding",
+  "homepageUrl": "https://w3ctag.github.io/guac-finding/",
   "description": "This finding is about Global User Agent Components (GUACs)",
   "isArchived": false,
   "isPrivate": false,
