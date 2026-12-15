@@ -24,6 +24,28 @@
  },
  {
   "@context": "https://w3c.github.io/groups/contexts/repository.jsonld",
+  "name": "native-app-payment-handler",
+  "owner": {
+   "login": "w3c"
+  },
+  "url": "https://github.com/w3c/native-app-payment-handler",
+  "isArchived": false,
+  "isPrivate": false,
+  "w3cjson": {
+   "group": [
+    "wg/payments"
+   ],
+   "contacts": [
+    "ij@w3.org"
+   ],
+   "repo-type": [
+    "rec-track"
+   ],
+   "exposed": true
+  }
+ },
+ {
+  "@context": "https://w3c.github.io/groups/contexts/repository.jsonld",
   "name": "payment-method-id",
   "owner": {
    "login": "w3c"
