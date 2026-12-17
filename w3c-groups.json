@@ -15775,7 +15775,7 @@
   "creation-date": "2026-12-17",
   "description": "<p>The Child Online Safety Codes Community Group develops, in the open, voluntary codes of conduct that turn legal duties to protect children online into specific, measurable commitments for online services. Its first work item is a draft Union-level code of conduct for online child safety, offered for assessment under Article 45 of the EU Digital Services Act.</p>\n\n<p>The group publishes Community Group Reports: code drafts, a change log, a common metric dictionary for reporting indicators, and summaries of public consultation responses. Anyone can review and comment, including child-rights organisations, researchers, service providers, regulators and young people’s representatives.</p>\n\n<p>The group does not write technical specifications. Where a commitment depends on a web technology, such as privacy-preserving age assurance with Verifiable Credentials and the Digital Credentials API, or interoperable guardian tools, the group points to existing W3C work and brings its requirements to the relevant groups, including the <a href=\"https://www.w3.org/groups/cg/online-safety/\">Online Safety Community Group</a>.</p>\n\n<p>This group does not certify, audit or endorse any organisation, service or code, and taking part implies no W3C endorsement. Decisions on adopting the code itself are taken by its signatories under the code’s own governance, outside this group.</p>",
   "shortname": "child-safety-codes",
-  "spec-publisher": true,
+  "spec-publisher": false,
   "discr": "w3cgroup",
   "_links": {
    "homepage": {
