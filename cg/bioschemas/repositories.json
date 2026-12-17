@@ -37,6 +37,22 @@
  },
  {
   "@context": "https://w3c.github.io/groups/contexts/repository.jsonld",
+  "name": "ENA-53-checklist-mapping",
+  "owner": {
+   "login": "BioSchemas"
+  },
+  "url": "https://github.com/BioSchemas/ENA-53-checklist-mapping",
+  "isArchived": false,
+  "isPrivate": false,
+  "w3cjson": {
+   "group": [
+    "cg/bioschemas"
+   ],
+   "exposed": true
+  }
+ },
+ {
+  "@context": "https://w3c.github.io/groups/contexts/repository.jsonld",
   "name": "LearningPath-sandbox",
   "owner": {
    "login": "BioSchemas"
