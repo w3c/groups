@@ -1,0 +1,112 @@
+{
+ "id": 181891,
+ "name": "Child Online Safety Codes of Conduct Community Group",
+ "is_closed": false,
+ "creation-date": "2026-12-17",
+ "description": "<p>The Child Online Safety Codes Community Group develops, in the open, voluntary codes of conduct that turn legal duties to protect children online into specific, measurable commitments for online services. Its first work item is a draft Union-level code of conduct for online child safety, offered for assessment under Article 45 of the EU Digital Services Act.</p>\n\n<p>The group publishes Community Group Reports: code drafts, a change log, a common metric dictionary for reporting indicators, and summaries of public consultation responses. Anyone can review and comment, including child-rights organisations, researchers, service providers, regulators and young people’s representatives.</p>\n\n<p>The group does not write technical specifications. Where a commitment depends on a web technology, such as privacy-preserving age assurance with Verifiable Credentials and the Digital Credentials API, or interoperable guardian tools, the group points to existing W3C work and brings its requirements to the relevant groups, including the <a href=\"https://www.w3.org/groups/cg/online-safety/\">Online Safety Community Group</a>.</p>\n\n<p>This group does not certify, audit or endorse any organisation, service or code, and taking part implies no W3C endorsement. Decisions on adopting the code itself are taken by its signatories under the code’s own governance, outside this group.</p>",
+ "shortname": "child-safety-codes",
+ "spec-publisher": false,
+ "discr": "w3cgroup",
+ "_links": {
+  "homepage": {
+   "href": "https://www.w3.org/community/child-safety-codes/"
+  },
+  "users": {
+   "href": "https://api.w3.org/groups/cg/child-safety-codes/users"
+  },
+  "services": {
+   "href": "https://api.w3.org/groups/cg/child-safety-codes/services"
+  },
+  "chairs": {
+   "href": "https://api.w3.org/groups/cg/child-safety-codes/chairs"
+  },
+  "join": {
+   "href": "https://www.w3.org/community/child-safety-codes/join"
+  },
+  "participations": {
+   "href": "https://api.w3.org/groups/cg/child-safety-codes/participations"
+  },
+  "self": {
+   "href": "https://api.w3.org/groups/cg/child-safety-codes"
+  }
+ },
+ "type": "community group",
+ "@context": "https://w3c.github.io/groups/contexts/group.jsonld",
+ "tr-publisher": false,
+ "group-type": "cg",
+ "identifier": "cg/child-safety-codes",
+ "services": [
+  {
+   "href": "https://api.w3.org/services/46390",
+   "title": "internal-child-safety-codes (Mailing List)",
+   "details": {
+    "closed": false,
+    "type": "lists",
+    "link": "https://lists.w3.org/Archives/Member/internal-child-safety-codes/",
+    "shortdesc": "internal-child-safety-codes",
+    "_links": {
+     "self": {
+      "href": "https://api.w3.org/services/46390"
+     },
+     "groups": {
+      "href": "https://api.w3.org/services/46390/groups"
+     }
+    }
+   }
+  },
+  {
+   "href": "https://api.w3.org/services/46388",
+   "title": "IRC (Chat)",
+   "details": {
+    "closed": false,
+    "type": "chat",
+    "link": "irc://irc.w3.org/#child-safety-codes",
+    "shortdesc": "IRC",
+    "_links": {
+     "self": {
+      "href": "https://api.w3.org/services/46388"
+     },
+     "groups": {
+      "href": "https://api.w3.org/services/46388/groups"
+     }
+    }
+   }
+  },
+  {
+   "href": "https://api.w3.org/services/46389",
+   "title": "public-child-safety-codes (Mailing List)",
+   "details": {
+    "closed": false,
+    "type": "lists",
+    "link": "https://lists.w3.org/Archives/Public/public-child-safety-codes/",
+    "shortdesc": "public-child-safety-codes",
+    "_links": {
+     "self": {
+      "href": "https://api.w3.org/services/46389"
+     },
+     "groups": {
+      "href": "https://api.w3.org/services/46389/groups"
+     }
+    }
+   }
+  },
+  {
+   "href": "https://api.w3.org/services/46387",
+   "title": "RSS (RSS)",
+   "details": {
+    "closed": false,
+    "type": "rss",
+    "link": "https://www.w3.org/community/child-safety-codes/feed/",
+    "shortdesc": "RSS",
+    "_links": {
+     "self": {
+      "href": "https://api.w3.org/services/46387"
+     },
+     "groups": {
+      "href": "https://api.w3.org/services/46387/groups"
+     }
+    }
+   }
+  }
+ ]
+}
