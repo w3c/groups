@@ -5,7 +5,7 @@
  "creation-date": "2026-11-30",
  "description": "<p>The mission of the Open Web Gaming and Creator Communities Group is to advance open, accessible, secure, and interoperable web technologies for gaming communities, livestreamers, content creators, digital artists, and independent online platforms. Our vision is to build a more connected, inclusive, and open web ecosystem where independent communities and digital creators can collaborate and grow.</p>\n\n<p>The group will focus on:</p>\n\n<ul>\n<li>Open web technologies for gaming and creator communities.</li>\n<li>Game server discovery and cross-platform integration.</li>\n<li>Livestreaming technologies and web-based media integration.</li>\n<li>Content discovery, creator profiles, and digital identity interoperability.</li>\n<li>Digital music, online radio, and accessible multimedia experiences.</li>\n<li>Responsible integration of artificial intelligence.</li>\n<li>Web accessibility, privacy, security, and digital inclusion.</li>\n<li>Open-source tools and sustainable community platforms.</li>\n</ul>\n\n<p>The group aims to produce publicly available technical reports, best practices, implementation examples, and educational resources that support innovation and international collaboration. This group will not publish Specifications.</p>\n\n<p>Initiated by the PTX Community, the group welcomes developers, gamers, streamers, musicians, digital creators, researchers, and technology enthusiasts from around the world. Participation is open to everyone, regardless of geographic location or organizational affiliation.</p>",
  "shortname": "webgamingcreators",
- "spec-publisher": true,
+ "spec-publisher": false,
  "discr": "w3cgroup",
  "_links": {
   "homepage": {
