@@ -27922,17 +27922,6 @@
  },
  {
   "@context": "https://w3c.github.io/groups/contexts/repository.jsonld",
-  "name": "i63126-pages-probe",
-  "owner": {
-   "login": "w3c"
-  },
-  "url": "https://github.com/w3c/i63126-pages-probe",
-  "description": "temp probe (delete me)",
-  "isArchived": false,
-  "isPrivate": false
- },
- {
-  "@context": "https://w3c.github.io/groups/contexts/repository.jsonld",
   "name": "identity-web-impact",
   "owner": {
    "login": "w3c"
