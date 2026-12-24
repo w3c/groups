@@ -537,23 +537,6 @@
  },
  {
   "@context": "https://w3c.github.io/groups/contexts/repository.jsonld",
-  "name": "validator-mapml",
-  "owner": {
-   "login": "Maps4HTML"
-  },
-  "url": "https://github.com/Maps4HTML/validator-mapml",
-  "description": "A clone of validator.nu for Map Markup Language - needs work / out of date",
-  "isArchived": false,
-  "isPrivate": false,
-  "w3cjson": {
-   "group": [
-    "cg/maps4html"
-   ],
-   "exposed": true
-  }
- },
- {
-  "@context": "https://w3c.github.io/groups/contexts/repository.jsonld",
   "name": "web-map-doc",
   "owner": {
    "login": "Maps4HTML"
